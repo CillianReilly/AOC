@@ -1,4 +1,3 @@
-// do I need the hastags?
 m:2{flip"#",'x,'"#"}/ssr[;".";" "]each read0`09.txt
 
 print:{
